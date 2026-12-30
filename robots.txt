@@ -1,2 +1,4 @@
+# Indexing is controlled by each report's robots meta tag.
+# Crawlers need access to read noindex.
 User-agent: *
-Disallow: /
+Disallow:
